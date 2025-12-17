@@ -1,4 +1,3 @@
-# Decision Log
 
 This page records key technical and organizational decisions made during the project.
 
