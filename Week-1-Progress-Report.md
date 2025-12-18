@@ -17,3 +17,7 @@ Week 1 focused on project initialization and planning activities.
 - Complete all Week 1 tasks and merge related pull requests into the `develop` branch.
 - Update the project board by moving completed tasks to the `Done` column.
 - Finalize the Week 1 progress report with links to issues and pull requests.
+
+## Week 1 Submission Note
+All Week 1 tasks were completed and documented on GitHub before the deadline.
+Repository activity, issues, pull requests, and decisions can be reviewed via the GitHub organization.
