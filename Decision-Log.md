@@ -31,3 +31,10 @@ and GitHub Wiki pages for weekly reports, meeting notes, and decision tracking.
 ## Team Communication
 Weekly meetings are documented in the GitHub Wiki to ensure transparency
 and maintain a clear record of discussions and decisions.
+
+## Week 3 Decisions
+
+- The project will transition from setup to implementation starting Week 3.
+- The C++ application will be built using CMake and linked with PostgreSQL via libpqxx.
+- Unit testing and CI automation are mandatory starting from Week 3.
+- Docker-based execution remains the primary runtime environment.
