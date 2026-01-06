@@ -38,3 +38,11 @@ and maintain a clear record of discussions and decisions.
 - The C++ application will be built using CMake and linked with PostgreSQL via libpqxx.
 - Unit testing and CI automation are mandatory starting from Week 3.
 - Docker-based execution remains the primary runtime environment.
+
+## Week 4 Decisions
+- Week 4 is dedicated to final verification (CI + Docker) and documentation completion.
+- Final merge to main will be performed at the end of Week 4 after checks pass.
+- A release tag will be created after the final merge to main.
+
+
+
