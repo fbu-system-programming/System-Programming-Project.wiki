@@ -20,3 +20,8 @@ Action Items:
 - Ahmet Murat Sencay will create Meeting Notes – Week 4 and Week 4 Progress Report pages and update Decision Log.
 - Mert Ali Mirzanlı will confirm Docker images/tags and ensure workflows run successfully.
 -Muhammet Ertuğrul Özcan  will address any last-minute issues from CI/tests if they appear.
+
+Verification Notes:
+- Docker images were pulled from Docker Hub and verified locally using Docker Compose. 
+- Application functionality was demonstrated via CLI inside the running container. 
+- Screenshots and logs were collected as evidence for Week 4 verification. ( in docs/evidance/)
